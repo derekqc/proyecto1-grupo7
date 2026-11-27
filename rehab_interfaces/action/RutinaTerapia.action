@@ -1,0 +1,16 @@
+# Goal: que paciente y que ejercicio
+string paciente_id
+string ejercicio
+---
+# Result
+bool completada
+int32 repeticiones_realizadas
+float32 puntaje_final
+string motivo
+---
+# Feedback: se envia mientras dura la rutina
+int32 repeticion_actual
+float32 puntaje
+float32 angulo_actual
+float32 esfuerzo
+float32 tiempo_restante_s
