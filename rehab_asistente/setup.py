@@ -20,6 +20,7 @@ setup(
         'console_scripts': [
             'seguimiento_esqueleto = rehab_asistente.seguimiento_esqueleto:main',
             'servidor_terapia = rehab_asistente.servidor_terapia:main',
+            'interfaz_terapeuta = rehab_asistente.interfaz_terapeuta:main',
             'consultar_paciente = rehab_asistente.consultar_paciente:main',
         ],
     },
