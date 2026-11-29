@@ -1,6 +1,6 @@
 # Proyecto 7: asistente robótico para terapias de rehabilitación motriz
 
-Proyecto 1 de Simulación de Sistemas Robóticos, grupo 7. ROS 2 Jazzy en Ubuntu 24.04.
+Proyecto 1 de Simulación de Sistemas Robóticos, grupo 7 (Peter Miranda, Diego Pontón, Derek Quinde). ROS 2 Jazzy en Ubuntu 24.04.
 
 El sistema simula un asistente para terapias de rodilla en hospitales del IESS y del MSP. Una cámara
 (simulada) sigue el esqueleto del paciente y publica el ángulo de la articulación. Un nodo central maneja la
@@ -41,7 +41,7 @@ Se pueden cambiar durante la rutina con `ros2 param set`. Si el valor está fuer
 ```bash
 mkdir -p ~/ws_rehab/src
 cd ~/ws_rehab/src
-git clone https://github.com/derekqc/ssr-proyecto7-rehabilitacion.git .
+git clone https://github.com/derekqc/proyecto1-grupo7.git .
 cd ~/ws_rehab
 colcon build
 source install/setup.bash
