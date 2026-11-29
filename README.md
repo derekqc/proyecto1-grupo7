@@ -36,6 +36,21 @@ Acción: `/rehab/rutina_terapia`. Servicio: `/rehab/consultar_paciente`.
 
 Se pueden cambiar durante la rutina con `ros2 param set`. Si el valor está fuera de rango, el nodo lo rechaza.
 
+## Dependencias
+
+- Ubuntu 24.04 con ROS 2 Jazzy (`ros-jazzy-desktop`), que ya trae `rclpy`, `std_msgs`, `action_msgs`,
+  `rcl_interfaces`, `rosidl_default_generators`, `launch_ros` y `rqt_graph`.
+- colcon: `sudo apt install python3-colcon-common-extensions`
+- Python 3.12 (viene con Ubuntu 24.04). No se usan librerías de Python externas.
+
+Si falta algo, se puede instalar con rosdep desde la raíz del workspace:
+
+```bash
+sudo rosdep init   # solo la primera vez
+rosdep update
+rosdep install --from-paths src --ignore-src -y
+```
+
 ## Cómo compilar
 
 ```bash
