@@ -1,0 +1,15 @@
+<launch>
+  <let name="config" value="$(find-pkg-share rehab_bringup)/config/terapia.yaml"/>
+
+  <node pkg="rehab_asistente" exec="seguimiento_esqueleto" name="seguimiento_esqueleto" output="screen">
+    <param from="$(var config)"/>
+  </node>
+
+  <node pkg="rehab_asistente" exec="servidor_terapia" name="servidor_terapia" output="screen">
+    <param from="$(var config)"/>
+  </node>
+
+  <node pkg="rehab_asistente" exec="interfaz_terapeuta" name="interfaz_terapeuta" output="screen">
+    <param from="$(var config)"/>
+  </node>
+</launch>

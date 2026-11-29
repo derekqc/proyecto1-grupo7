@@ -1,0 +1,25 @@
+seguimiento_esqueleto:
+  ros__parameters:
+    paciente_id: "paciente_01"
+    articulacion: "rodilla_derecha"
+    frecuencia_hz: 30.0
+    angulo_paciente_max: 95.0
+    ritmo_rep_hz: 0.25
+    tasa_fatiga: 0.004
+    ruido_vision_deg: 1.5
+
+servidor_terapia:
+  ros__parameters:
+    nivel_resistencia: 5
+    angulo_max_flexion: 90.0
+    repeticiones: 15
+    duracion_rutina_s: 900.0
+    umbral_fatiga: 0.85
+    tasa_control_hz: 10.0
+
+interfaz_terapeuta:
+  ros__parameters:
+    paciente_id: "paciente_01"
+    ejercicio: "flexion_rodilla"
+    cancelar_por_fatiga: true
+    espera_inicio_s: 3.0
