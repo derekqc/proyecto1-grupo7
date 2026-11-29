@@ -19,6 +19,8 @@ setup(
     entry_points={
         'console_scripts': [
             'seguimiento_esqueleto = rehab_asistente.seguimiento_esqueleto:main',
+            'servidor_terapia = rehab_asistente.servidor_terapia:main',
+            'consultar_paciente = rehab_asistente.consultar_paciente:main',
         ],
     },
 )
